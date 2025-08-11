@@ -81,10 +81,10 @@ const Socials = () => {
 
     emailjs
       .send(
-        'service_mlrheqh',
-        'template_ios0r8j',
+        ' ',
+        ' ',
         templateParams,
-        'Z9uH2JbktnY8EwRbv'
+        ' '
       )
       .then(
         (response) => {
